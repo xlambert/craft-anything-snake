@@ -14,3 +14,13 @@ cargo run --release
 - Your top 5 scores are saved between runs.
 
 `./target/release/snake --self-test out.json` plays the core loop and reports each step. `MECHANICS.md` lists the game's numbers.
+
+## 3D web version (three.js)
+
+`web/` holds a browser version built with three.js: a 3D board seen from a tilted camera, the same rules, and a top-5 list saved in the browser. Craft Anything built it in Clean-room mode from the running Rust game. three.js is included locally, so it works offline.
+
+```bash
+cd web && python3 main.py
+```
+
+That serves the page and opens it in your browser. Any static web server also works; opening `index.html` straight from disk won't, because browsers block JavaScript modules loaded from `file://`.

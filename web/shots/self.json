@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "step": "title",
+      "passed": true,
+      "detail": "title screen shown, demo snake took 9 steps"
+    },
+    {
+      "step": "move",
+      "passed": true,
+      "detail": "Enter started the game; snake moved 5 cells right in 750 ms"
+    },
+    {
+      "step": "turn",
+      "passed": true,
+      "detail": "S turned down, Left turned left, D (reverse) ignored, Up turned up"
+    },
+    {
+      "step": "act",
+      "passed": true,
+      "detail": "ate an apple: score 0\u219210, length 3\u21924, step 150\u2192146 ms"
+    },
+    {
+      "step": "hud",
+      "passed": true,
+      "detail": "score \"10\", best \"10\", mode \"Walls: solid\", Length 4 drawn"
+    },
+    {
+      "step": "pause",
+      "passed": true,
+      "detail": "P froze the snake for 1 s, Esc resumed it"
+    },
+    {
+      "step": "wall",
+      "passed": true,
+      "detail": "ran into the wall: state \"over\", cause \"wall\", saved high score 10"
+    },
+    {
+      "step": "wrap",
+      "passed": true,
+      "detail": "Tab switched to wrap-around; snake crossed the right edge 23 steps and is still alive at x=11"
+    },
+    {
+      "step": "self",
+      "passed": true,
+      "detail": "turned into its own body: cause \"self\""
+    },
+    {
+      "step": "highscores",
+      "passed": true,
+      "detail": "title screen lists top 5: 60, 50, 40, 30, 20"
+    }
+  ]
+}

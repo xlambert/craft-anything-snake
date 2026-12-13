@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "values": [
+    {"name": "board width", "group": "board", "value": 20, "unit": "cells", "estimated": true},
+    {"name": "board height", "group": "board", "value": 20, "unit": "cells", "estimated": true},
+    {"name": "camera field of view", "group": "camera", "value": 40, "unit": "deg", "estimated": true},
+    {"name": "camera tilt above board", "group": "camera", "value": 58, "unit": "deg", "estimated": true},
+    {"name": "starting length", "group": "movement", "value": 3, "unit": "cells", "estimated": true},
+    {"name": "starting step time", "group": "movement", "value": 150, "unit": "ms", "estimated": true},
+    {"name": "speed-up per apple", "group": "movement", "value": 4, "unit": "ms", "estimated": true},
+    {"name": "fastest step time", "group": "movement", "value": 60, "unit": "ms", "estimated": true},
+    {"name": "queued turns", "group": "movement", "value": 2, "unit": "turns", "estimated": true},
+    {"name": "growth per apple", "group": "movement", "value": 1, "unit": "cells", "estimated": true},
+    {"name": "apple score", "group": "scoring", "value": 10, "unit": "points", "source": "person's request"},
+    {"name": "apples speed the snake up", "group": "scoring", "value": true, "source": "person's request"},
+    {"name": "wall hit ends game", "group": "modes", "value": true, "source": "person's request"},
+    {"name": "self hit ends game", "group": "modes", "value": true, "source": "person's request"},
+    {"name": "edge modes", "group": "modes", "value": "solid walls / wrap-around", "source": "person's request"},
+    {"name": "default edge mode", "group": "modes", "value": "solid walls", "estimated": true},
+    {"name": "high-score list size", "group": "scoring", "value": 5, "unit": "entries", "source": "person's request"},
+    {"name": "steer keys", "group": "controls", "value": "arrow keys or WASD", "source": "person's request"},
+    {"name": "pause keys", "group": "controls", "value": "P or Esc", "source": "person's request"},
+    {"name": "edge mode key", "group": "controls", "value": "Tab", "source": "person's request"},
+    {"name": "start keys", "group": "controls", "value": "Enter or Space", "estimated": true},
+    {"name": "demo snake step time", "group": "title", "value": 110, "unit": "ms", "estimated": true},
+    {"name": "demo restart delay", "group": "title", "value": 900, "unit": "ms", "estimated": true}
+  ]
+}

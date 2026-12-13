@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+
+<div id="hud" class="hidden">
+  <div class="hud-left">
+    <div class="label">Score</div>
+    <div id="hud-score" class="value">0</div>
+  </div>
+  <div class="hud-center">
+    <div id="hud-mode" class="pill">Walls: solid</div>
+    <div id="hud-length" class="small">Length 3</div>
+  </div>
+  <div class="hud-right">
+    <div class="label">Best</div>
+    <div id="hud-best" class="value">0</div>
+  </div>
+</div>
+
+<div id="title">
+  <div class="title-top">
+    <h1>SNAKE</h1>
+    <p class="sub">3D edition</p>
+  </div>
+  <div class="title-scores scores card">
+    <h2>High scores</h2>
+    <ol id="score-list"></ol>
+  </div>
+  <div class="title-bottom">
+    <p class="blink start">Press Enter or Space to play</p>
+    <div class="mode-row">Edges: <span id="title-mode" class="pill">Solid walls</span> <span class="key">Tab</span> to switch</div>
+    <p class="help">Move with <span class="key">&uarr;</span><span class="key">&darr;</span><span class="key">&larr;</span><span class="key">&rarr;</span> or <span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span> &middot; <span class="key">P</span> / <span class="key">Esc</span> pause</p>
+  </div>
+</div>
+
+<div id="paused" class="panel hidden">
+  <h2>Paused</h2>
+  <p>Press <span class="key">P</span> or <span class="key">Esc</span> to continue</p>
+  <p class="help"><span class="key">Q</span> back to the title screen</p>
+</div>
+
+<div id="over" class="panel hidden">
+  <h2>Game over</h2>
+  <p class="final">Score <span id="over-score">0</span></p>
+  <p id="over-new" class="new hidden">New high score!</p>
+  <div class="scores">
+    <ol id="over-list"></ol>
+  </div>
+  <p class="blink">Press Enter or Space to play again</p>
+  <p class="help"><span class="key">Esc</span> title screen</p>
+</div>
+
+<pre id="self-test-result" class="hidden"></pre>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
