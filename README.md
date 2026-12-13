@@ -24,3 +24,8 @@ cd web && python3 main.py
 ```
 
 That serves the page and opens it in your browser. Any static web server also works; opening `index.html` straight from disk won't, because browsers block JavaScript modules loaded from `file://`.
+
+## Play online
+
+Once GitHub Pages is on (Settings → Pages → Source: GitHub Actions), the web version is at
+https://xlambert.github.io/craft-anything-snake/ and redeploys on every push that changes `web/`.
