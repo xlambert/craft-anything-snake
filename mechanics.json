@@ -1,0 +1,150 @@
+{
+ "version": 1,
+ "values": [
+  {
+   "name": "board width",
+   "group": "board",
+   "value": 24,
+   "unit": "cells",
+   "estimated": true
+  },
+  {
+   "name": "board height",
+   "group": "board",
+   "value": 20,
+   "unit": "cells",
+   "estimated": true
+  },
+  {
+   "name": "cell size",
+   "group": "board",
+   "value": 28,
+   "unit": "px",
+   "estimated": true
+  },
+  {
+   "name": "edges",
+   "group": "rules",
+   "value": "solid walls (wrap selectable with Tab)",
+   "estimated": true
+  },
+  {
+   "name": "starting length",
+   "group": "movement",
+   "value": 3,
+   "unit": "cells",
+   "estimated": true
+  },
+  {
+   "name": "move interval at start",
+   "group": "movement",
+   "value": 200,
+   "unit": "ms",
+   "source": "person request: start slower (exact value estimated)"
+  },
+  {
+   "name": "move interval speed-up per apple",
+   "group": "movement",
+   "value": 7,
+   "unit": "ms",
+   "source": "person request: speed up faster (exact value estimated)"
+  },
+  {
+   "name": "minimum move interval",
+   "group": "movement",
+   "value": 60,
+   "unit": "ms",
+   "estimated": true
+  },
+  {
+   "name": "reverse direction allowed",
+   "group": "movement",
+   "value": false,
+   "estimated": true
+  },
+  {
+   "name": "turn buffer",
+   "group": "controls",
+   "value": 2,
+   "unit": "turns",
+   "estimated": true
+  },
+  {
+   "name": "points per apple",
+   "group": "scoring",
+   "value": 10,
+   "unit": "points",
+   "estimated": true
+  },
+  {
+   "name": "growth per apple",
+   "group": "scoring",
+   "value": 1,
+   "unit": "cells",
+   "estimated": true
+  },
+  {
+   "name": "apples on board",
+   "group": "scoring",
+   "value": 1,
+   "estimated": true
+  },
+  {
+   "name": "best score kept",
+   "group": "scoring",
+   "value": "top of saved list",
+   "source": "person request"
+  },
+  {
+   "name": "crash flash before game over",
+   "group": "timers",
+   "value": 0.6,
+   "unit": "s",
+   "estimated": true
+  },
+  {
+   "name": "steer keys",
+   "group": "controls",
+   "value": "arrows or WASD",
+   "estimated": true
+  },
+  {
+   "name": "start / restart keys",
+   "group": "controls",
+   "value": "Space or Enter",
+   "estimated": true
+  },
+  {
+   "name": "pause keys",
+   "group": "controls",
+   "value": "P or Esc",
+   "estimated": true
+  },
+  {
+   "name": "toggle edges key",
+   "group": "controls",
+   "value": "Tab",
+   "estimated": true
+  },
+  {
+   "name": "demo snake move interval",
+   "group": "computer player",
+   "value": 90,
+   "unit": "ms",
+   "estimated": true
+  },
+  {
+   "name": "high-score list size",
+   "group": "scoring",
+   "value": 5,
+   "unit": "entries",
+   "source": "person request"
+  },
+  {
+   "name": "high scores saved between runs",
+   "group": "scoring",
+   "value": true,
+   "source": "person request"
+  }
+ ]
+}

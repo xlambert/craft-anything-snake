@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "steps": [
+    {"step": "move", "passed": true, "detail": "started=true; moved 3 cells right in 0.5 s, then turned up and moved 2 cells in 0.3 s"},
+    {"step": "act", "passed": true, "detail": "ate 1 apple(s): length 3 -> 4, score +10, new apple on a free cell: true, move time 140 ms -> 137 ms"},
+    {"step": "rules", "passed": true, "detail": "hit the wall -> game over: true; best score kept: true; restart resets score and length: true"},
+    {"step": "hud", "passed": true, "detail": "drawn: score, best, length and edge mode above the board; missing: []; 194190 bright pixels on screen"}
+  ]
+}
